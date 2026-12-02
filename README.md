@@ -1,4 +1,4 @@
-# 🚀 Roadmap: Desarrollo de Programacion con IA (2027)
+# 🚀 Roadmap: Desarrollo de Programacion con IA (año 2027)
 
 > **Autor:** Alejandro Gustavo Sabatini  
 > **Nota:** Asistido por IA en su evaluación y configuración cognitiva.  
