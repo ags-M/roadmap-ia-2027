@@ -4,6 +4,25 @@
 > **Nota:** Asistido por IA en su evaluación y configuración cognitiva.  
 > **Duración:** 6 meses (24 semanas) · **Ritmo:** 10-15 horas semanales  
 > **Proyecto Columna Vertebral:** "Aprendiz IA" (evolutivo)
+<img width="1274" height="743" alt="El_Nuevo_Programador" src="https://github.com/user-attachments/assets/94623904-e0be-4a25-96a9-7c435e37042d" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 📖 Acerca de este proyecto
 Este repositorio contiene un **roadmap práctico e independiente** de 6 meses, diseñado y estructurado por mí para llevar a un perfil junior o autodidacta al desarrollo de software moderno con Inteligencia Artificial. 
