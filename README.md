@@ -1,4 +1,4 @@
-# 🚀 Roadmap Autodidacta: Desarrollo con IA (2027)
+# 🚀 Roadmap: Desarrollo de Programacion con IA (año 2027)
 
 > **Autor:** Alejandro Gustavo Sabatini  
 > **Nota:** Asistido por IA en su evaluación y configuración cognitiva.  
@@ -17,7 +17,7 @@ Está construido a partir de las competencias reales que el sector espera, con u
 - **Transparencia total:** Diseñado por un desarrollador humano con la asistencia estratégica de Inteligencia Artificial como copiloto cognitivo.
 
 ## 📂 Contenido del repositorio
-- `Plan_Autodidacta_Desarrollo_IA_Mejorado.pdf`: El documento completo y detallado del plan de estudio.
+- `Plan_Desarrollo_IA_2027.pdf`: El documento completo y detallado del plan de estudio.
 - `LICENSE`: Licencia de uso y distribución del material (Creative Commons BY 4.0).
 
 ## 🛠️ Cómo usar este plan
