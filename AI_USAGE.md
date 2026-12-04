@@ -11,7 +11,7 @@ El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sab
 
 OpenCode	 
 
-Qwen
+ 
 
 Deep Seek
 
