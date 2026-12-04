@@ -15,7 +15,7 @@ OpenCode
 
 [ChatGPT](https://chatgpt.com/)
 
-Gemini
+[Gemini](https://gemini.google.com/)
 
 [Qwen](https://chat.qwen.ai/)
 
