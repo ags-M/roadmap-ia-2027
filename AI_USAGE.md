@@ -9,11 +9,13 @@ El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sab
 
 ## Herramientas y modelos usados
 
-Herramienta	Modelo	Período de uso
-OpenCode	Claude (asistente NOVA)	Dic 2026 - actualidad
-ChatGPT / Gemini	Modelos 2026	Dic 2026
-Partes asistidas por IA
-Plan_Desarrollo_IA_2027.pdf (documento principal)
+##Herramienta	           ##Modelo	                   ## Período de uso
+OpenCode	     Qwen-Deep // Seek (asistente NOVA)           Dic 2026 
+ChatGPT          	       GPT-4o                             Dic 2026
+
+##Partes asistidas por IA
+
+##Plan_Desarrollo_IA_2027.pdf (documento principal)
 Tarea: Diseño, estructura y redacción del plan de estudio completo
 Modelo usado: Claude via OpenCode + ChatGPT
 Nivel de modificación humana: 50%-50% (colaboración)
