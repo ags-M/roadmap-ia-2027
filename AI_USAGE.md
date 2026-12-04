@@ -32,4 +32,4 @@ El autor revisaba, corregía, decidía qué incluir, reorganizaba y validaba con
 
 
 Última actualización: Diciembre 2026
-Este documento se actualiza cuando hay cambios significativos en eluso de IA sobre el proyecto.
+Este documento se actualiza cuando hay cambios significativos en el uso de IA sobre el proyecto.
