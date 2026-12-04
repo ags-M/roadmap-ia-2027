@@ -32,7 +32,7 @@ Está construido a partir de las competencias reales que el sector espera, con u
 ## 🎯 Características principales
 - **Proyecto evolutivo:** "Aprendiz IA", una aplicación que crece mes a mes (desde una CLI de notas hasta un sistema multi-agente en la nube).
 - **Metodología cognitiva probada:** Consistencia, exposición espaciada, *active recall* y práctica deliberada.
-- **Enfoque profesional:** Clean Architecture, SOLID, CI/CD, Docker, OWASP y LLMOps.
+- **Enfoque profesional:** Clean Architecture, SOLID, CI/CD, Docker, OWASP y LLMOps. Prompt-Engineering 
 - **Transparencia total:** Diseñado por un desarrollador humano con la asistencia estratégica de Inteligencia Artificial como copiloto cognitivo.
 
 ## 📂 Contenido del repositorio
