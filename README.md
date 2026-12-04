@@ -48,4 +48,4 @@ Está construido a partir de las competencias reales que el sector espera, con u
 
 ---
 *“El plan no se completa con buenas intenciones: se completa con horas de teclado.”* 
-Estoy usando [Visual Studio Code](https://code.visualstudio.com/) 
+Edito código con [Visual Studio Code](https://code.visualstudio.com/) Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Triexe -13-
