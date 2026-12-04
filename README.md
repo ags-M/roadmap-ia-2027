@@ -47,5 +47,8 @@ Está construido a partir de las competencias reales que el sector espera, con u
 4. Documenta tu propio progreso en un "segundo cerebro" (Obsidian, Notion o un repo paralelo).
 
 ---
-*“El plan no se completa con buenas intenciones: se completa con horas de teclado.”* 
-Edito código con [Visual Studio Code](https://code.visualstudio.com/) Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Triexe -13-
+*“El plan no se completa con buenas intenciones: se completa con horas de teclado.”*
+
+Edito código con [Visual Studio Code](https://code.visualstudio.com/) 
+
+Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Triexe -13-
