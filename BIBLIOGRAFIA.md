@@ -1,4 +1,4 @@
-## 🚀 Bibliografía — 📂 Plan_Desarrollo_IA_2027
+## 🚀 Bibliografía — 📂 Plan_Desarrollo_IA_2027 configurado con Nova 
 
 ---
 
