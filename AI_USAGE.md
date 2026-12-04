@@ -1,4 +1,4 @@
-<img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/7955a1dd-4251-416e-a8d8-8ce84fab9dac" />
+
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/59c05dae-f50c-4bf3-b9e5-2a744cb69294" />
 
 ## 📌 Uso de IA en este proyecto 🤖
