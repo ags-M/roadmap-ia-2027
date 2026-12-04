@@ -7,11 +7,17 @@ Este documento hace referencia al uso de Inteligencia Artificial en la creación
 ## Declaración general
 El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sabatini con asistencia de IA como copiloto cognitivo. La IA actuó en evaluación, organización de contenidos, redacción de ejerciciosy curación de referencias. Las decisiones finales, objetivos, gates de avance, elección del proyecto columna vertebral y criterio profesional son exclusivamente humanos.
 
-## Herramientas y modelos usados
+## Herramientas y modelos usados:
 
-##Herramienta
-OpenCode	     Qwen-Deep // Seek (asistente NOVA)           Dic 2026 
-ChatGPT          	       GPT-4o                             Dic 2026
+OpenCode	 
+
+Qwen
+
+Deep Seek
+
+ChatGPT
+
+Gemini
 
 ##Partes asistidas por IA
 
