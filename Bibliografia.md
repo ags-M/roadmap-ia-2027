@@ -1,13 +1,13 @@
 ## Bibliografía Plan_Desarrollo_IA_2027
 
-## 1. Rutas de aprendizaje autodidacta en Ingeniería de IA (2026)
+## 1. Rutas de aprendizaje en Ingeniería de IA (2026)
 
 - Priya C., Bala. *How to Become an AI Engineer in 2026: A Self-Study Roadmap*. KDnuggets. https://www.kdnuggets.com/how-to-become-an-ai-engineer-in-2026-a-self-study-roadmap
 - Bouchard, L.-F. *Start AI Engineering in 2026*. GitHub (louisfb01/start-ai-engineering). https://github.com/louisfb01/start-ai-engineering
 - Cacartag. *Open Source AI Engineering Roadmap*. GitHub. https://github.com/cacartag/Ai-Engineering-Roadmap
 - Scrimba. *How to Become an AI Engineer: 2026 Developer Roadmap*. https://scrimba.com/articles/how-to-become-an-ai-engineer-a-developers-roadmap-for-2026/
 
-## 2. Metodología de aprendizaje autodidacta y crítica cognitiva
+## 2. Metodología de aprendizaje y crítica cognitiva
 
 - Amiri, S. M. H., Akter, N., Mithila, M., & Islam, M. M. (2026). *The GPS for thinking: How AI partners are reshaping student metacognition*. Indonesian Journal of Innovation and Applied Sciences, 6(2), 271-282. https://ojs.literacyinstitute.org/index.php/ijias/article/view/2774
 - Kosmyna et al. (MIT Media Lab, 2025) — “deuda cognitiva”. Referencia secundaria en: *Cognitive Offloading or Cognitive Debt?* (Zenodo, mayo 2026). https://www.zenodo.org/records/22080142
