@@ -9,7 +9,7 @@ El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sab
 
 ## Herramientas y modelos usados
 
-##Herramienta-----------##Modelo----------------------## Período de uso
+##Herramienta<---------->##Modelo----------------------## Período de uso
 OpenCode	     Qwen-Deep // Seek (asistente NOVA)           Dic 2026 
 ChatGPT          	       GPT-4o                             Dic 2026
 
