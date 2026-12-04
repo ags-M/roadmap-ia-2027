@@ -1,5 +1,5 @@
 
-<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/59c05dae-f50c-4bf3-b9e5-2a744cb69294" />
+<img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/59c05dae-f50c-4bf3-b9e5-2a744cb69294" /> NOVA mi dulce copiloto
 
 ## 📌 Uso de IA en este proyecto 🤖
 
