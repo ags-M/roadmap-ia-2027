@@ -11,9 +11,7 @@ El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sab
 
 OpenCode	 
 
- 
-
-Deep Seek
+[Deep Seek](https://chat.deepseek.com/)
 
 ChatGPT
 
