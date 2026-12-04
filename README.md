@@ -24,6 +24,7 @@
 
 
 Imagen tomada del curso de Desarrollo con IA -El nuevo Programador - (imagen modificada por mi con [Qwen](https://qwen.ai/home)
+
 Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
 
 
