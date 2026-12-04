@@ -34,7 +34,8 @@ El autor revisaba, corregía, decidía qué incluir, reorganizaba y validaba con
 Última actualización: Diciembre 2026
 Este documento se actualiza cuando hay cambios significativos en el uso de IA sobre el proyecto.
 
-<img width="512" height="512" alt="linux (1)" src="https://github.com/user-attachments/assets/ad70e155-5075-443b-af16-910c6d0ed8b7" />  Utilizo LINUX-GNU como SO -distro Debian Triexe -13-
+<img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/3c008de0-3853-4352-9b2b-ba9cfc7efb85" />
+ Utilizo LINUX-GNU como SO -distro Debian Triexe -13-
 
 
 
