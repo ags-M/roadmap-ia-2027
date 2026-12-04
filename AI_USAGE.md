@@ -41,7 +41,7 @@ Este documento se actualiza cuando hay cambios significativos en el uso de IA so
 
 Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Triexe -13- [Debian](https://www.debian.org/index.es.html)
 
-<img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/3c008de0-3853-4352-9b2b-ba9cfc7efb85" />
+<img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/3c008de0-3853-4352-9b2b-ba9cfc7efb85" /> 🎖️
 
 
 
