@@ -6,7 +6,7 @@
 > **Proyecto Columna Vertebral:** "Aprendiz IA" (evolutivo)
 <img width="2672" height="1552" alt="El_nuevo_Desarrollador" src="https://github.com/user-attachments/assets/b9a1c4be-d73e-4486-bd4d-430aedbc911f" />
 
-Tomada del curso de Desarrollo con IA-El nuevo Programador [BIGschool]()y modificado por mi con QWEN 
+Tomada del curso de Desarrollo con IA-El nuevo Programador [BIGschool](https://thebigschool.com/) y modificado por mi con QWEN IA
 [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
 
 
