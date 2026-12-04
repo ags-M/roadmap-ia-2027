@@ -4,27 +4,27 @@
 > **Nota:** Asistido por IA en su evaluación y configuración cognitiva.  
 > **Duración:** 6 meses (24 semanas) · **Ritmo:** 10-15 horas semanales  
 > **Proyecto Columna Vertebral:** "Aprendiz IA" (evolutivo)
-<img width="2672" height="1552" alt="El_nuevo_Desarrollador" src="https://github.com/user-attachments/assets/b9a1c4be-d73e-4486-bd4d-430aedbc911f" />
+<img width="2672" height="1552" alt="El_nuevo_Desarrollador_con_IA" src="https://github.com/user-attachments/assets/bb4a54ac-9e05-4517-ae8d-740ed7f9ccbc" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Imagen tomada del curso de Desarrollo con IA -El nuevo Programador - y cambios realizados por mi autoria con QWEN IA
 Ver [Certificado](https://github.com/ags-M/Portafolio-Certificaciones/blob/main/Certificado%20Desarrollo%20con%20IA%20El%20nuevo%20Programador.png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ## 📖 Acerca de este proyecto
