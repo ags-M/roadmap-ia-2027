@@ -13,7 +13,7 @@ OpenCode
 
 [Deep Seek](https://chat.deepseek.com/)
 
-ChatGPT
+[ChatGPT](https://chatgpt.com/)
 
 Gemini
 
