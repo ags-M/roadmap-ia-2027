@@ -1,4 +1,4 @@
-## Bibliografía Plan_Desarrollo_IA_2027
+## 🚀 Bibliografía Plan_Desarrollo_IA_2027
 
 ## 1. Rutas de aprendizaje en Ingeniería de IA (2026)
 
