@@ -21,7 +21,7 @@ Gemini
 
 Z.ai
 
-##Partes asistidas por IA
+## Partes asistidas por IA
 
 ##Plan_Desarrollo_IA_2027.pdf (documento principal)
 
