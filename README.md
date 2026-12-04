@@ -52,3 +52,5 @@ Está construido a partir de las competencias reales que el sector espera, con u
 Edito código con [Visual Studio Code](https://code.visualstudio.com/) 
 
 Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Triexe -13-
+[Debian](https://www.debian.org/index.es.html)
+
