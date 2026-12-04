@@ -19,7 +19,7 @@ OpenCode
 
 [Qwen](https://chat.qwen.ai/)
 
-Z.ai
+[Z.ai](https://chat.z.ai/)
 
 ## Partes asistidas por IA
 
