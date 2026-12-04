@@ -1,3 +1,4 @@
+<img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/7955a1dd-4251-416e-a8d8-8ce84fab9dac" />
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/59c05dae-f50c-4bf3-b9e5-2a744cb69294" />
 
 ## 📌 Uso de IA en este proyecto 🤖
@@ -36,7 +37,8 @@ Este documento se actualiza cuando hay cambios significativos en el uso de IA so
 
 <img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/3c008de0-3853-4352-9b2b-ba9cfc7efb85" />
  
-Utilizo LINUX-GNU como SO -distro Debian Triexe -13-
+Utilizo LINUX-GNU como SO -distro Debian Triexe -13-<img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/a186cd7f-25c1-4776-8ee2-722644c36b04" />
+
 
 
 
