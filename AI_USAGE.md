@@ -19,6 +19,8 @@ ChatGPT
 
 Gemini
 
+[Qwen](https://chat.qwen.ai/)
+
 Z.ai
 
 ## Partes asistidas por IA
