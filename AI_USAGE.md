@@ -39,7 +39,7 @@ Este documento se actualiza cuando hay cambios significativos en el uso de IA so
  
  <img width="96" height="96" alt="icons8-debian-96" src="https://github.com/user-attachments/assets/a186cd7f-25c1-4776-8ee2-722644c36b04" />
 
-Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Triexe -13- [Debian](https://www.debian.org/index.es.html)
+Utilizo LINUX-GNU como Sistema Operativo.🐧💻 Distribución: Debian Trixie -13- [Debian](https://www.debian.org/index.es.html)
 
 <img width="199" height="115" alt="registro linux" src="https://github.com/user-attachments/assets/3c008de0-3853-4352-9b2b-ba9cfc7efb85" /> 🎖️
 
