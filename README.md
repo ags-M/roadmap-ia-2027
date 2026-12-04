@@ -4,7 +4,8 @@
 > **Nota:** Asistido por IA en su evaluación y configuración cognitiva.  
 > **Duración:** 6 meses (24 semanas) · **Ritmo:** 10-15 horas semanales  
 > **Proyecto Columna Vertebral:** "Aprendiz IA" (evolutivo)
-<img width="1274" height="743" alt="El_Nuevo_Programador" src="https://github.com/user-attachments/assets/94623904-e0be-4a25-96a9-7c435e37042d" />
+<img width="2672" height="1552" alt="El_nuevo_Desarrollador" src="https://github.com/user-attachments/assets/b9a1c4be-d73e-4486-bd4d-430aedbc911f" />
+
 
 
 
