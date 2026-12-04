@@ -1,6 +1,6 @@
 ## 🚀 Bibliografía Unificada — Plan_Desarrollo_IA_2027
 
-## 1.-Rutas de aprendizaje en Ingeniería de IA (2026)
+## 1.-📂 Rutas de aprendizaje en Ingeniería de IA (2026)
    
 Priya C., Bala. How to Become an AI Engineer in 2026: A Self-Study Roadmap. KDnuggets. https://www.kdnuggets.com/how-to-become-an-ai-engineer-in-2026-a-self-study-roadmap
 
@@ -10,7 +10,7 @@ Cacartag. Open Source AI Engineering Roadmap. GitHub. https://github.com/cacarta
 
 Scrimba. How to Become an AI Engineer: 2026 Developer Roadmap. https://scrimba.com/articles/how-to-become-an-ai-engineer-a-developers-roadmap-for-2026/
 
-## 2.-Metodología de aprendizaje y crítica cognitiva
+## 2.-📂 Metodología de aprendizaje y crítica cognitiva
    
 Amiri, S. M. H., Akter, N., Mithila, M., & Islam, M. M. (2026). The GPS for thinking: How AI partners are reshaping student metacognition. Indonesian Journal of Innovation and Applied Sciences, 6(2), 271-282. https://ojs.literacyinstitute.org/index.php/ijias/article/view/2774
 
@@ -18,12 +18,12 @@ Kosmyna et al. (MIT Media Lab, 2025) — “deuda cognitiva”. Referencia secun
 
 Shaw & Nave (2026) — “rendición cognitiva”. Referencia secundaria en: Tri-System Theory: Reshaping Dual-Process Models in the Era of Artificial Cognition (Zenodo, 2026). https://zenodo.org/records/22993170
 
-## 3.-Programa de referencia: IA Generativa Aplicada y Prompt Engineering 2026 (UTN)
+## 3.-📂 Programa de referencia: IA Generativa Aplicada y Prompt Engineering 2026 (UTN)
    
 Ona, Francisco. Curso de Inteligencia Artificial Aplicada y Prompt Engineering 2026. UTN Aprender Online. https://aprenderonline.frrq.utn.edu.ar/curso/curso-de-inteligencia-artificial-aplicada-y-prompt-engineering-2026/
 
 
-## 4.-Marco normativo y de gobernanza de IA (Argentina e internacional)
+## 4.-📂 Marco normativo y de gobernanza de IA (Argentina e internacional)
 
 Ley 25.326 de Protección de Datos Personales (Argentina) y AAIP. https://www.argentina.gob.ar/aaip/datospersonales
 
@@ -45,7 +45,7 @@ EU AI Act (Reg. 2024/1689) + AI Omnibus (mayo 2026). https://eur-lex.europa.eu/e
 
 OWASP Top 10 for LLM Applications 2025 (LLM08: embeddings). https://owasp.org/www-project-top-10-for-large-language-model-applications/
 
-## 5.-Herramientas y plataformas operativas
+## 5.-📂 Herramientas y plataformas operativas
 
 Obsidian. https://obsidian.md
 
@@ -67,7 +67,7 @@ OWASP API Security Top 10. https://owasp.org/www-project-api-security/
 
 OWASP LLM Top 10. https://owasp.org/www-project-top-10-for-large-language-model-applications/
 
-## 6.-Programa Académico IA Generativa Aplicada y Prompt Engineering 2026 (UTN)
+## 6.-📂 Programa Académico IA Generativa Aplicada y Prompt Engineering 2026 (UTN)
 
 Kaplan, J. et al. (2020). Scaling Laws for Neural Language Models. https://arxiv.org/abs/2001.08361
 
@@ -115,7 +115,7 @@ Model Context Protocol. https://modelcontextprotocol.io
 
 Claude Computer Use docs. https://docs.claude.com/en/docs/agents-and-tools/computer-use
 
-## 7.-Seguridad de LLMs, prompt injection y riesgos
+## 7.-📂 Seguridad de LLMs, prompt injection y riesgos
 
 OWASP. Top 10 for LLM Applications 2025. https://owasp.org/www-project-top-10-for-large-language-model-applications/
 
@@ -123,7 +123,7 @@ Anthropic. Safe AI Practices.
 
 MITRE ATLAS framework. https://atlas.mitre.org
 
-## 8.-Evaluación, criterio profesional y marco normativo
+## 8.-📂 Evaluación, criterio profesional y marco normativo
 
 NIST. AI Risk Management Framework 1.0. https://www.nist.gov/itl/ai-risk-management-framework
 
