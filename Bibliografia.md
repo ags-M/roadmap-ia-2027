@@ -2,7 +2,7 @@
 
 ## 1. Rutas de aprendizaje autodidacta en Ingeniería de IA (2026)
 
-- [Priya C., Bala. *How to Become an AI Engineer in 2026: A Self-Study Roadmap*. KDnuggets](https://www.kdnuggets.com/how-to-become-an-ai-engineer-in-2026-a-self-study-roadmap)
+- Priya C., Bala. *How to Become an AI Engineer in 2026: A Self-Study Roadmap*. KDnuggets. https://www.kdnuggets.com/how-to-become-an-ai-engineer-in-2026-a-self-study-roadmap
 - Bouchard, L.-F. *Start AI Engineering in 2026*. GitHub (louisfb01/start-ai-engineering). https://github.com/louisfb01/start-ai-engineering
 - Cacartag. *Open Source AI Engineering Roadmap*. GitHub. https://github.com/cacartag/Ai-Engineering-Roadmap
 - Scrimba. *How to Become an AI Engineer: 2026 Developer Roadmap*. https://scrimba.com/articles/how-to-become-an-ai-engineer-a-developers-roadmap-for-2026/
