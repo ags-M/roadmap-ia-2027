@@ -27,7 +27,7 @@
 ## 📖 Acerca de este proyecto
 Este repositorio contiene un **roadmap, autogestionado, práctico e independiente** de 6 u 8 meses, diseñado y 
 estructurado por mí para llegar a un perfil junior de desarrollo de software moderno con Inteligencia Artificial, ver
-[Bibliografia](https://github.com/ags-M/roadmap-ia-2027/blob/main/Bibliografia.md). 
+[Bibliografia](https://github.com/ags-M/roadmap-ia-2027/blob/main/BIBLIOGRAFIA.md). 
 
 Está construido a partir de las competencias reales que el sector espera, con un enfoque equilibrado en **Teoría + Práctica + Portfolio**.
 
