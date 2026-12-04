@@ -16,14 +16,7 @@
 ## 3. Programa de referencia: IA Generativa Aplicada y Prompt Engineering 2026 (UTN)
 
 - Ona, Francisco. *Curso de Inteligencia Artificial Aplicada y Prompt Engineering 2026*. UTN Aprender Online. https://aprenderonline.frrq.utn.edu.ar/curso/curso-de-inteligencia-artificial-aplicada-y-prompt-engineering-2026/
-  - Unidad 01 — Bienvenidos al mundo de la IA conversacional 2026
-  - Unidad 02 — Anatomía del prompt y comunicación con la IA
-  - Unidad 03 — Técnicas modernas de prompting
-  - Unidad 04 — Conversaciones, razonamiento y refinamiento
-  - Unidad 05 — Multimodalidad, documentos, RAG y contexto largo
-  - Unidad 06 — Agentes, MCP, workflows y computer use
-  - Unidad 07 — Seguridad de LLMs, prompt injection y riesgos
-  - Unidad 08 — Evaluación, criterio profesional y marco normativo
+
 
 ## 4. Marco normativo y de gobernanza de IA (Argentina e internacional)
 
