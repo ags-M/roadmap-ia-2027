@@ -10,7 +10,7 @@ El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sab
 
 ## Herramientas y modelos usados:
 
-OpenCode	 
+[OpenCode](https://opencode.ai/)	 
 
 [Deep Seek](https://chat.deepseek.com/)
 
