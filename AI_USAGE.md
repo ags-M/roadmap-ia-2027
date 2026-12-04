@@ -5,7 +5,7 @@
 Este documento hace referencia al uso de Inteligencia Artificial en la creacióndel Plan_Desarrollo_IA_2027, conforme a la Sección 16.6 del propio plan.
 
 ## Declaración general
-El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sabatini con asistencia de IA como copiloto cognitivo. La IA actuó en evaluación, organización de contenidos, redacción de ejerciciosy curación de referencias. Las decisiones finales, objetivos, gates de avance, elección del proyecto columna vertebral y criterio profesional son exclusivamente humanos.
+El Plan_Desarrollo_IA_2027 fue diseñado y estructurado por AlejandroGustavo Sabatini con asistencia de IA como copiloto cognitivo, se utilizaron programas universitarios y de otras escuelas para generar un contenido consistente. La IA actuó en evaluación, organización de contenidos, redacción de ejerciciosy curación de referencias. Las decisiones finales, objetivos, gates de avance, elección del proyecto columna vertebral y criterio profesional son exclusivamente humanos.
 
 ## Herramientas y modelos usados:
 
