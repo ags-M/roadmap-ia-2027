@@ -2,7 +2,7 @@
 
 ---
 
-## 1. 📂 Rutas de aprendizaje en Ingeniería de IA (2026)
+## 1. 📂 Rutas de aprendizaje en Ingeniería de IA (2026-2027)
 
 - Priya C., Bala. *How to Become an AI Engineer in 2026: A Self-Study Roadmap*. KDnuggets.  
   https://www.kdnuggets.com/how-to-become-an-ai-engineer-in-2026-a-self-study-roadmap
@@ -28,14 +28,14 @@
 
 ---
 
-## 3. 📂 Programa de referencia: IA Generativa Aplicada y Prompt Engineering 2026
+## 3. 📂 Programa de referencia: IA Generativa Aplicada y Prompt Engineering 2026 - 2027
 
 - Ona, Francisco. *Curso de Inteligencia Artificial Aplicada y Prompt Engineering 2026*. UTN Aprender Online.  
   https://aprenderonline.frrq.utn.edu.ar/curso/curso-de-inteligencia-artificial-aplicada-y-prompt-engineering-2026/
 
 ---
 
-## 4. 📂 Programa Académico IA Generativa Aplicada y Prompt Engineering 2026
+## 4. 📂 Programa Académico IA Generativa Aplicada y Prompt Engineering 2026 -2027
 
 ### 4.1 Fundamentos y escalado
 - Kaplan, J. et al. (2020). *Scaling Laws for Neural Language Models*.  
