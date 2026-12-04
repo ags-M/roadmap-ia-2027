@@ -25,7 +25,7 @@
 
 
 ## 📖 Acerca de este proyecto
-Este repositorio contiene un **roadmap práctico e independiente** de 6 meses, diseñado y estructurado por mí para llevar a un perfil junior o autodidacta al desarrollo de software moderno con Inteligencia Artificial. 
+Este repositorio contiene un **roadmap práctico e independiente** de 6 u 8 meses, diseñado y estructurado por mí para llevar a un perfil junior o autodidacta al desarrollo de software moderno con Inteligencia Artificial. 
 
 Está construido a partir de las competencias reales que el sector espera, con un enfoque equilibrado en **Teoría + Práctica + Portfolio**.
 
