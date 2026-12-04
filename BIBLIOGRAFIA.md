@@ -1,5 +1,7 @@
 ## 🚀 Bibliografía — 📂 Plan_Desarrollo_IA_2027
 
+---
+
 ## 1. 📂 Rutas de aprendizaje en Ingeniería de IA (2026)
 
 - Priya C., Bala. *How to Become an AI Engineer in 2026: A Self-Study Roadmap*. KDnuggets.  
@@ -72,7 +74,10 @@
   https://owasp.org/www-project-top-10-for-large-language-model-applications/
 
 ### 4.5 Multimodalidad
-- Documentación oficial: Anthropic Vision/PDF docs · OpenAI Vision & Audio
+- Anthropic. *PDF Support*.  
+  https://platform.claude.com/docs/en/build-with-claude/pdf-support
+- OpenAI. *Vision Guide* · *Audio Guide*.  
+  https://platform.openai.com/docs/guides/vision · https://platform.openai.com/docs/guides/audio
 
 ### 4.6 Agentes y orquestación
 - Anthropic. *Building Effective Agents* (dic 2024).  
