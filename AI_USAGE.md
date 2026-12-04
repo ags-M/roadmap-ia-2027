@@ -1,6 +1,6 @@
 <img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/59c05dae-f50c-4bf3-b9e5-2a744cb69294" />
 
-## Uso de IA en este proyecto
+## Uso de IA en este proyecto 🤖
 
 Este documento hace referencia al uso de Inteligencia Artificial en la creacióndel Plan_Desarrollo_IA_2027, conforme a la Sección 16.6 del propio plan.
 
