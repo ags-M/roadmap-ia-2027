@@ -33,3 +33,8 @@ El autor revisaba, corregía, decidía qué incluir, reorganizaba y validaba con
 
 Última actualización: Diciembre 2026
 Este documento se actualiza cuando hay cambios significativos en el uso de IA sobre el proyecto.
+
+<img width="512" height="512" alt="linux" src="https://github.com/user-attachments/assets/04ada413-6a23-4a8e-8b2b-9149f9b09c3a" /> Utilizo LINUX-GNU como SO -distro Debian Triexe -13-
+
+
+
