@@ -23,7 +23,7 @@ OpenCode
 
 ## Partes asistidas por IA
 
-## Plan_Desarrollo_IA_2027.pdf (documento principal)
+## 🎯 Plan_Desarrollo_IA_2027.pdf (documento principal)
 
 Tarea: Diseño, estructura y redacción del plan de estudio completo
 Nivel de modificación humana: 50%-50% (colaboración)
