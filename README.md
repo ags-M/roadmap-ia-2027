@@ -47,4 +47,5 @@ Está construido a partir de las competencias reales que el sector espera, con u
 4. Documenta tu propio progreso en un "segundo cerebro" (Obsidian, Notion o un repo paralelo).
 
 ---
-*“El plan no se completa con buenas intenciones: se completa con horas de teclado.”*
+*“El plan no se completa con buenas intenciones: se completa con horas de teclado.”* 
+Estoy usando [Visual Studio Code](https://code.visualstudio.com/) 
