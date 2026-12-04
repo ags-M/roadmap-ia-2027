@@ -1,4 +1,4 @@
-## 🚀 Bibliografía — 📂 Plan_Desarrollo_IA_2027 configurado con Nova 
+## 🚀 Bibliografía — 📂 Plan_Desarrollo_IA_2027 configurado con [NOVA](https://github.com/ags-M/roadmap-ia-2027/blob/main/AI_USAGE.md) 
 
 ---
 
